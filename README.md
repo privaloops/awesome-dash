@@ -22,6 +22,7 @@ A curated list of resources for learning MPEG DASH
 - [libdash](https://github.com/bitmovin/libdash) - A C++ library which implements DASH standard by bitmovin.
 - [Shaka Player](https://github.com/google/shaka-player) - A JavaScript library which implements a DASH client by Google.
 - [videojs-contrib-dash](https://github.com/videojs/videojs-contrib-dash) - video.js MPEG-DASH Source Handler.
+- [hevc.js](https://github.com/privaloops/hevc.js) - HEVC/H.265 WASM decoder with dash.js plugin. Client-side HEVC to H.264 transcoding for browsers without native support.
 
 ## Contributing
 Your contributions are always welcome!
